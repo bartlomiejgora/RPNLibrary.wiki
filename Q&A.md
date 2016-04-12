@@ -8,8 +8,8 @@ A: RPNLibrary is Open Source, free to use Reversive Polish Notation library for 
 **Q: How to use RPNLibrary?**
 A: It’s simple, you get the jar from SourceForge, or source from GitHub, and just use the factory:
 
-`import pl.bgora.rpn.Calculator
-Calculator  calc = Calculator.createDefaultCalculator()`
+    import pl.bgora.rpn.Calculator
+    Calculator  calc = Calculator.createDefaultCalculator()
 
 Then user the calculate function:
 
