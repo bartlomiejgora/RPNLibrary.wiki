@@ -8,7 +8,7 @@ A: RPNLibrary is Open Source, free to use Reversive Polish Notation library for 
 **Q: How to use RPNLibrary?**
 A: It’s simple, you get the jar from SourceForge, or source from GitHub, and just use the factory:
 import pl.bgora.rpn.Calculator
-Calculator  calc = Calculator.createDefaultCalculator()
+`Calculator  calc = Calculator.createDefaultCalculator()`
 Then user the calculate function:
 `BigDecimal result = calc.calculate("2^3*(12/6)+18/3+5.0/2");`
 
