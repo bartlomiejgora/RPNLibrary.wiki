@@ -81,7 +81,7 @@ And then you can add your function like that:
 import pl.bgora.rpn.advanced.CalculatorInterface;
 import pl.bgora.rpn.advanced.AdvancedCalculatorFactory;
 import pl.bgora.rpn.advanced.CalculatorEngine;
-
+//...
         CalculatorInterface calc;
         AdvancedCalculatorFactory advancedCalculatorFactory = new AdvancedCalculatorFactory();
         CalculatorEngine engine = advancedCalculatorFactory.getDefaultEngine();
