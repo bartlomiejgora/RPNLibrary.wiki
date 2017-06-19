@@ -7,6 +7,6 @@ functionalities: +,-,*,/ with () Sin, cos, tg, ctg.
 
 example:
 ```java
-pl.bgora.Calculator calc = Calculator.createDefaultCalculator();
+pl.bgora.rpn.Calculator calc = Calculator.createDefaultCalculator();
 BigDecimal result = calc.calculate("2^3*(12/6)+18/3+5.0/2");
 ```
