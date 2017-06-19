@@ -4,14 +4,17 @@ Added pl.bgora.rpn.advanced.AdvancedCalculatorFactory</br>
 
 The advanced Calculator works with CalculationEngine, which uses strategy pattern to run.
 please see:</br>
-pl.bgora.rpn.AbstractOperatorStrategy</br>
-pl.bgora.rpn.AbstractFunctionStrategy</br>
+pl.bgora.rpn.advanced.operators.AbstractOperatorStrategy</br>
+pl.bgora.rpn.advanced.functions.AbstractFunctionStrategy</br>
 
 ### Example 1:
 
 
 ```java
-        AdvancedCalculatorFactory advancedCalculatorFactory = new AdvancedCalculatorFactory();
+import pl.bgora.rpn.advanced.AdvancedCalculatorFactory;
+//...
+//
+        pl.bgora.rpn.advanced.AdvancedCalculatorFactory advancedCalculatorFactory = new AdvancedCalculatorFactory();
         calc = advancedCalculatorFactory.createCalulator();
 ```
 ### Example 2:
@@ -20,7 +23,9 @@ Assume that you want to add a function sqrt(number), which will return The squar
 AbstractFunctionStrategy like this:
 
 ```java
-public class SqrtFunctionStrategy extends AbstractFunctionStrategy {
+import pl.bgora.rpn.advanced.AbstractFunctionStrategy;
+//...
+public class SqrtFunctionStrategy extends pl.bgora.rpn.advanced.AbstractFunctionStrategy {
     public SqrtFunctionStrategy() {
         super("sqrt", 1, RoundingMode.HALF_EVEN);
     }
@@ -35,6 +40,11 @@ public class SqrtFunctionStrategy extends AbstractFunctionStrategy {
 And then you can add your function like that:
 
 ```java
+import pl.bgora.rpn.advanced.CalculatorInterface;
+import pl.bgora.rpn.advanced.AdvancedCalculatorFactory;
+import pl.bgora.rpn.advanced.CalculatorEngine;
+
+//...
         CalculatorInterface calc;
         AdvancedCalculatorFactory advancedCalculatorFactory = new AdvancedCalculatorFactory();
         CalculatorEngine engine = advancedCalculatorFactory.getDefaultEngine();
@@ -47,6 +57,8 @@ Assume that you want to add a function max(number, number), which will return gr
 AbstractFunctionStrategy like this:
 
 ```java
+import pl.bgora.rpn.advanced.AbstractFunctionStrategy;
+//...
 public class MaxFunctionStrategy extends AbstractFunctionStrategy {
     public MaxFunctionStrategy() {
         super("max", 2, RoundingMode.HALF_EVEN);
@@ -65,6 +77,11 @@ public class MaxFunctionStrategy extends AbstractFunctionStrategy {
 And then you can add your function like that:
 
 ```java
+
+import pl.bgora.rpn.advanced.CalculatorInterface;
+import pl.bgora.rpn.advanced.AdvancedCalculatorFactory;
+import pl.bgora.rpn.advanced.CalculatorEngine;
+
         CalculatorInterface calc;
         AdvancedCalculatorFactory advancedCalculatorFactory = new AdvancedCalculatorFactory();
         CalculatorEngine engine = advancedCalculatorFactory.getDefaultEngine();
